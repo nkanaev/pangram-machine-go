@@ -1,0 +1,11 @@
+GOARCH=amd64
+GOEXPERIMENT=simd
+BINARY=pangram
+
+build:
+	GOARCH=$(GOARCH) GOEXPERIMENT=$(GOEXPERIMENT) go build -o $(BINARY) .
+
+test:
+	GOARCH=$(GOARCH) GOEXPERIMENT=$(GOEXPERIMENT) go test .
+
+.PHONY: build test
