@@ -377,7 +377,7 @@ func PangramMachine(initialConstants *[26]int, profiles *[51]Profile, onSolution
 }
 
 func main() {
-	fmt.Print("Enter intial text: ")
+	fmt.Print("Enter initial text: ")
 	reader := bufio.NewReader(os.Stdin)
 	initialText, err := reader.ReadString('\n')
 	if err != nil {
