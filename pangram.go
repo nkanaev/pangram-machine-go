@@ -16,12 +16,12 @@ type Profile struct {
 }
 
 func ProfileFromArray(array [16]uint8) Profile {
-	return Profile{archsimd.LoadUint8x16(&array)}
+	return Profile{archsimd.LoadUint8x16Array(&array)}
 }
 
 func (p Profile) ToArray() [16]uint8 {
 	var array [16]uint8
-	p.vector.Store(&array)
+	p.vector.StoreArray(&array)
 	return array
 }
 
